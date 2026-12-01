@@ -18,7 +18,7 @@ let receivedData = false;
 let data = []; //list of incoming data
 let pause = false;
 //let colors =  ["#96ceb4","#ffeead","#ffcc5c","#ff6f69"];
-let colors = ["#3c9eff","#ff445d","#f8d248","#5bcca0","#aaaaaa"]
+let colors = ["#3c9eff","#ff445d","#f8d248","#5bcca0","#aaaaaa","#3c9eff","#ff445d","#f8d248","#5bcca0","#aaaaaa"]
 let values =[]; //Array for Data Objects
 let canvas,plot;
 /**anymoves regocnizes if any if the object ist moving. When this is the cas the
@@ -236,6 +236,7 @@ function createDataObjects(){
   for(let i = 0; i < data.length; i = i+2){
     a =new Value(data[i],20+100*i,30,i/2);
     values.push(a);}
+    console.log(values);
 }
 
 function storeData(){
